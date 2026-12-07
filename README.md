@@ -4,6 +4,9 @@ Meu currículo profissional como desenvolvedor em versão página de web.
 
 ## Atualizações recentes
 
+\\ 07/12/2026:
+(·) Ajuste na experiência profissional da IMA, motivado pela transferência de setor de atendimento
+
 \\ 20/10/2026:
 (+) Nova experiência profissional
 (·) Ajustes e otimização da seção de experiências profissionais ao imprimir
